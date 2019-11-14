@@ -34,7 +34,7 @@ object MyConfig: RootConfigCategory("foo.json5") {
 
     var bool: Boolean by option(true, "bool")
 
-    var number: Long by option(1L, "int)
+    var number: Long by option(1L, "int")
 
     // Fun fact, this calls a different overload of the option function
     var ranged: Long by option(1L, 1L..3L, "ranged")
