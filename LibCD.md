@@ -1,6 +1,6 @@
 Paradox Config adds several conditions for testing options within a LibCD `.mcmeta` file: `pconfig:option` and `pconfig:contains`
 
-### `pconfig:option`:
+### `pconfig:option`
 
 Used to compare an option to a specified value.
 
