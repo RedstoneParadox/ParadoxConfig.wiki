@@ -1,5 +1,7 @@
 ### Creating the Config Class
 
+(You can find the full example [here](https://github.com/RedstoneParadox/paradox-config/blob/master/src/main/java/redstoneparadox/paradoxconfig/example/MyConfig.kt))
+
 To setup your config, you will first need to create an `object` that extends `RootConfigCategory`. You will need to pass the name of the config file to the superclass constructor. You will also need to override the `serializer` and `deserializer` `val`s to provide implementations of `ConfigSerializer` and `ConfigDeserializer`, respectively. ParadoxConfig comes with Jankson-based implementations if you have Jankson as a dependency; otherwise, you will need to make your own.
 
 ```kotlin
