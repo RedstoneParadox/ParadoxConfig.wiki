@@ -27,7 +27,7 @@ option: The full key of the config option.
 contains: The array of objects to test if the option contains.
 
 ```json
-"pconfig:option": {
+"pconfig:contains": {
   "config": "foo:bar.json",
   "option": "greetings.english",
   "contains": [ "Hello!", "Howdy!", "Greetings!" ]
