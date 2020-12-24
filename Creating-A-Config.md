@@ -10,11 +10,14 @@ object MyConfig: ConfigCategory("my_config.json5") {
 
 ### Setting up loading and saving
 
-Next you will need to go `fabric.mod.json` and add the `pconfig` key with an array containing all the classpaths of your config classes (in case you want to have more than one).
+Next you will need to go `fabric.mod.json` and add the `paradoxconfig` key with an object containing the package your config classes are in and an array with the config classes themselves (in case you want to have more than one).
 
 ```json
   "custom": {
-    "pconfig": ["mod.config.package.MyConfig"]
+    "paradoxconfig": {
+        "package": "my.config.package",
+        "configs": [ "MyConfig" ]
+    }
   }
 ```
 
@@ -22,7 +25,7 @@ After this, you should be able to run the game and ParadoxConfig will create you
 
 ### Adding Options
 
-ParadoxConfig uses Kotlin delegates to provide option functionality. To create an option delegate, simply call the `option` method in your config class and pass a default value, option key, and a comment if you wish (not all file formats support comments). If your option holds a numeric value, you can additionally pass a range after the default option to limit values to that range.
+ParadoxConfig uses Kotlin delegates to provide option functionality. To create an option delegate, simply call the `option` method in your config class and pass a default value, option key, and comment if you wish (not all file formats support comments). If your option holds a numeric value, you can additionally pass a range after the default option to limit values to that range.
 
 ```kotlin
 object MyConfig: ConfigCategory("my_config.json5") {
